@@ -1,0 +1,61 @@
+scenario_id,input_length,observed_techniques,last_observed_technique,target_step,next_technique,target_reported_time,source_url,chronology_basis
+INC001,1,"[""T1190""]",T1190,2,T1136.001,2023-01-21 06:46:42 UTC,https://www.ic3.gov/CSA/2023/230907.pdf,timestamped_report
+INC001,2,"[""T1190"", ""T1136.001""]",T1136.001,3,T1003.001,2023-01-21 06:49:40 UTC,https://www.ic3.gov/CSA/2023/230907.pdf,timestamped_report
+INC001,3,"[""T1190"", ""T1136.001"", ""T1003.001""]",T1003.001,4,T1219,2023-01-21 06:50:59 UTC,https://www.ic3.gov/CSA/2023/230907.pdf,timestamped_report
+INC001,4,"[""T1190"", ""T1136.001"", ""T1003.001"", ""T1219""]",T1219,5,T1021.001,2023-01-21 14:02:45 UTC,https://www.ic3.gov/CSA/2023/230907.pdf,timestamped_report
+INC001,5,"[""T1190"", ""T1136.001"", ""T1003.001"", ""T1219"", ""T1021.001""]",T1021.001,6,T1053.005,2023-01-21 14:33:11 UTC,https://www.ic3.gov/CSA/2023/230907.pdf,timestamped_report
+INC001,6,"[""T1190"", ""T1136.001"", ""T1003.001"", ""T1219"", ""T1021.001"", ""T1053.005""]",T1053.005,7,T1505.003,2023-02-02 05:51:08 UTC,https://www.ic3.gov/CSA/2023/230907.pdf,timestamped_report
+INC002,1,"[""T1190""]",T1190,2,T1505.003,Jul-22,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-190a,reported_relative_order
+INC002,2,"[""T1190"", ""T1505.003""]",T1505.003,3,T1018,Jul-22,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-190a,reported_relative_order
+INC002,3,"[""T1190"", ""T1505.003"", ""T1018""]",T1018,4,T1078,Jul-22,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-190a,reported_relative_order
+INC002,4,"[""T1190"", ""T1505.003"", ""T1018"", ""T1078""]",T1078,5,T1572,Jul-22,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-190a,reported_relative_order
+INC002,5,"[""T1190"", ""T1505.003"", ""T1018"", ""T1078"", ""T1572""]",T1572,6,T1087.002,Aug-22,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-190a,reported_relative_order
+INC002,6,"[""T1190"", ""T1505.003"", ""T1018"", ""T1078"", ""T1572"", ""T1087.002""]",T1087.002,7,T1039,Aug-22,https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-190a,reported_relative_order
+INC003,1,"[""T1204.002""]",T1204.002,2,T1053.005,Day 1,https://thedfirreport.com/2024/06/10/icedid-brings-screenconnect-and-csharp-streamer-to-alphv-ransomware-deployment/,reported_relative_order
+INC003,2,"[""T1204.002"", ""T1053.005""]",T1053.005,3,T1018,Day 1,https://thedfirreport.com/2024/06/10/icedid-brings-screenconnect-and-csharp-streamer-to-alphv-ransomware-deployment/,reported_relative_order
+INC003,3,"[""T1204.002"", ""T1053.005"", ""T1018""]",T1018,4,T1219,Day 1,https://thedfirreport.com/2024/06/10/icedid-brings-screenconnect-and-csharp-streamer-to-alphv-ransomware-deployment/,reported_relative_order
+INC003,4,"[""T1204.002"", ""T1053.005"", ""T1018"", ""T1219""]",T1219,5,T1003.001,Day 1,https://thedfirreport.com/2024/06/10/icedid-brings-screenconnect-and-csharp-streamer-to-alphv-ransomware-deployment/,reported_relative_order
+INC003,5,"[""T1204.002"", ""T1053.005"", ""T1018"", ""T1219"", ""T1003.001""]",T1003.001,6,T1021.001,Day 2,https://thedfirreport.com/2024/06/10/icedid-brings-screenconnect-and-csharp-streamer-to-alphv-ransomware-deployment/,reported_relative_order
+INC003,6,"[""T1204.002"", ""T1053.005"", ""T1018"", ""T1219"", ""T1003.001"", ""T1021.001""]",T1021.001,7,T1567,Before Day 8,https://thedfirreport.com/2024/06/10/icedid-brings-screenconnect-and-csharp-streamer-to-alphv-ransomware-deployment/,reported_relative_order
+INC003,7,"[""T1204.002"", ""T1053.005"", ""T1018"", ""T1219"", ""T1003.001"", ""T1021.001"", ""T1567""]",T1567,8,T1486,Day 8,https://thedfirreport.com/2024/06/10/icedid-brings-screenconnect-and-csharp-streamer-to-alphv-ransomware-deployment/,reported_relative_order
+INC004,1,"[""T1190""]",T1190,2,T1033,Day 1,https://thedfirreport.com/2025/05/19/another-confluence-bites-the-dust-falling-to-elpaco-team-ransomware/,reported_relative_order
+INC004,2,"[""T1190"", ""T1033""]",T1033,3,T1219,Day 1,https://thedfirreport.com/2025/05/19/another-confluence-bites-the-dust-falling-to-elpaco-team-ransomware/,reported_relative_order
+INC004,3,"[""T1190"", ""T1033"", ""T1219""]",T1219,4,T1136.001,Before Day 3,https://thedfirreport.com/2025/05/19/another-confluence-bites-the-dust-falling-to-elpaco-team-ransomware/,reported_relative_order
+INC004,4,"[""T1190"", ""T1033"", ""T1219"", ""T1136.001""]",T1136.001,5,T1003.001,Before Day 3,https://thedfirreport.com/2025/05/19/another-confluence-bites-the-dust-falling-to-elpaco-team-ransomware/,reported_relative_order
+INC004,5,"[""T1190"", ""T1033"", ""T1219"", ""T1136.001"", ""T1003.001""]",T1003.001,6,T1021.001,Day 3,https://thedfirreport.com/2025/05/19/another-confluence-bites-the-dust-falling-to-elpaco-team-ransomware/,reported_relative_order
+INC004,6,"[""T1190"", ""T1033"", ""T1219"", ""T1136.001"", ""T1003.001"", ""T1021.001""]",T1021.001,7,T1486,Day 3 (~62h),https://thedfirreport.com/2025/05/19/another-confluence-bites-the-dust-falling-to-elpaco-team-ransomware/,reported_relative_order
+INC005,1,"[""T1190""]",T1190,2,T1087,Minutes later,https://thedfirreport.com/2025/02/24/confluence-exploit-leads-to-lockbit-ransomware/,reported_relative_order
+INC005,2,"[""T1190"", ""T1087""]",T1087,3,T1021.001,Within first hour,https://thedfirreport.com/2025/02/24/confluence-exploit-leads-to-lockbit-ransomware/,reported_relative_order
+INC005,3,"[""T1190"", ""T1087"", ""T1021.001""]",T1021.001,4,T1105,Within first two hours,https://thedfirreport.com/2025/02/24/confluence-exploit-leads-to-lockbit-ransomware/,reported_relative_order
+INC005,4,"[""T1190"", ""T1087"", ""T1021.001"", ""T1105""]",T1105,5,T1072,Later in intrusion,https://thedfirreport.com/2025/02/24/confluence-exploit-leads-to-lockbit-ransomware/,reported_relative_order
+INC005,5,"[""T1190"", ""T1087"", ""T1021.001"", ""T1105"", ""T1072""]",T1072,6,T1486,~2 hours,https://thedfirreport.com/2025/02/24/confluence-exploit-leads-to-lockbit-ransomware/,reported_relative_order
+INC006,1,"[""T1204.002""]",T1204.002,2,T1053.005,Early intrusion,https://thedfirreport.com/2025/01/27/cobalt-strike-and-a-pair-of-socks-lead-to-lockbit-ransomware/,reported_relative_order
+INC006,2,"[""T1204.002"", ""T1053.005""]",T1053.005,3,T1090,Before exfiltration,https://thedfirreport.com/2025/01/27/cobalt-strike-and-a-pair-of-socks-lead-to-lockbit-ransomware/,reported_relative_order
+INC006,3,"[""T1204.002"", ""T1053.005"", ""T1090""]",T1090,4,T1567.002,Before Day 11,https://thedfirreport.com/2025/01/27/cobalt-strike-and-a-pair-of-socks-lead-to-lockbit-ransomware/,reported_relative_order
+INC006,4,"[""T1204.002"", ""T1053.005"", ""T1090"", ""T1567.002""]",T1567.002,5,T1048,Following day,https://thedfirreport.com/2025/01/27/cobalt-strike-and-a-pair-of-socks-lead-to-lockbit-ransomware/,reported_relative_order
+INC006,5,"[""T1204.002"", ""T1053.005"", ""T1090"", ""T1567.002"", ""T1048""]",T1048,6,T1569.002,Day 11,https://thedfirreport.com/2025/01/27/cobalt-strike-and-a-pair-of-socks-lead-to-lockbit-ransomware/,reported_relative_order
+INC006,6,"[""T1204.002"", ""T1053.005"", ""T1090"", ""T1567.002"", ""T1048"", ""T1569.002""]",T1569.002,7,T1486,Day 11,https://thedfirreport.com/2025/01/27/cobalt-strike-and-a-pair-of-socks-lead-to-lockbit-ransomware/,reported_relative_order
+INC007,1,"[""T1204.002""]",T1204.002,2,T1105,Early intrusion,https://thedfirreport.com/2025/03/31/fake-zoom-ends-in-blacksuit-ransomware/,reported_relative_order
+INC007,2,"[""T1204.002"", ""T1105""]",T1105,3,T1105,After 9 days,https://thedfirreport.com/2025/03/31/fake-zoom-ends-in-blacksuit-ransomware/,reported_relative_order
+INC007,3,"[""T1204.002"", ""T1105"", ""T1105""]",T1105,4,T1021.001,Later,https://thedfirreport.com/2025/03/31/fake-zoom-ends-in-blacksuit-ransomware/,reported_relative_order
+INC007,4,"[""T1204.002"", ""T1105"", ""T1105"", ""T1021.001""]",T1021.001,5,T1560.001,Later,https://thedfirreport.com/2025/03/31/fake-zoom-ends-in-blacksuit-ransomware/,reported_relative_order
+INC007,5,"[""T1204.002"", ""T1105"", ""T1105"", ""T1021.001"", ""T1560.001""]",T1560.001,6,T1567.002,Later,https://thedfirreport.com/2025/03/31/fake-zoom-ends-in-blacksuit-ransomware/,reported_relative_order
+INC007,6,"[""T1204.002"", ""T1105"", ""T1105"", ""T1021.001"", ""T1560.001"", ""T1567.002""]",T1567.002,7,T1486,Final stage,https://thedfirreport.com/2025/03/31/fake-zoom-ends-in-blacksuit-ransomware/,reported_relative_order
+INC008,1,"[""T1204.002""]",T1204.002,2,T1071.001,Day 1,https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/,reported_relative_order
+INC008,2,"[""T1204.002"", ""T1071.001""]",T1071.001,3,T1560.001,Day 2,https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/,reported_relative_order
+INC008,3,"[""T1204.002"", ""T1071.001"", ""T1560.001""]",T1560.001,4,T1048,Day 2,https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/,reported_relative_order
+INC008,4,"[""T1204.002"", ""T1071.001"", ""T1560.001"", ""T1048""]",T1048,5,T1105,Day 5/6,https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/,reported_relative_order
+INC008,5,"[""T1204.002"", ""T1071.001"", ""T1560.001"", ""T1048"", ""T1105""]",T1105,6,T1047,Day 6,https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/,reported_relative_order
+INC009,1,"[""T1021.001""]",T1021.001,2,T1021.001,Minutes later,https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/,reported_relative_order
+INC009,2,"[""T1021.001"", ""T1021.001""]",T1021.001,3,T1136.001,Early intrusion,https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/,reported_relative_order
+INC009,3,"[""T1021.001"", ""T1021.001"", ""T1136.001""]",T1136.001,4,T1135,Later,https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/,reported_relative_order
+INC009,4,"[""T1021.001"", ""T1021.001"", ""T1136.001"", ""T1135""]",T1135,5,T1560.001,Later,https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/,reported_relative_order
+INC009,5,"[""T1021.001"", ""T1021.001"", ""T1136.001"", ""T1135"", ""T1560.001""]",T1560.001,6,T1567,Later,https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/,reported_relative_order
+INC009,6,"[""T1021.001"", ""T1021.001"", ""T1136.001"", ""T1135"", ""T1560.001"", ""T1567""]",T1567,7,T1486,Day 9,https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/,reported_relative_order
+INC010,1,"[""T1204.002""]",T1204.002,2,T1105,Day 1,https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/,reported_relative_order
+INC010,2,"[""T1204.002"", ""T1105""]",T1105,3,T1021,Day 1,https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/,reported_relative_order
+INC010,3,"[""T1204.002"", ""T1105"", ""T1021""]",T1021,4,T1003.003,Day 1,https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/,reported_relative_order
+INC010,4,"[""T1204.002"", ""T1105"", ""T1021"", ""T1003.003""]",T1003.003,5,T1572,Day 2,https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/,reported_relative_order
+INC010,5,"[""T1204.002"", ""T1105"", ""T1021"", ""T1003.003"", ""T1572""]",T1572,6,T1048,Day 2,https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/,reported_relative_order
+INC010,6,"[""T1204.002"", ""T1105"", ""T1021"", ""T1003.003"", ""T1572"", ""T1048""]",T1048,7,T1486,Later,https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/,reported_relative_order
+INC010,7,"[""T1204.002"", ""T1105"", ""T1021"", ""T1003.003"", ""T1572"", ""T1048"", ""T1486""]",T1486,8,T1486,Two days later,https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/,reported_relative_order

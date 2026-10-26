@@ -16,7 +16,7 @@ Training Example   |   Input (Known Technique)        | Target (next technique)
 '''
 import argparse
 import json
-import pathlib import Path
+from pathlib import Path
 import pandas as pd
 
 def build_examples(df: pd.DataFrame) -> pd.DataFrame:
@@ -56,7 +56,7 @@ def build_examples(df: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame.from_records(records)
 
 def main():
-    parser = argparse.ArugmentParser()
+    parser = argparse.ArgumentParser()
     parser.add_argument('input_csv', type=Path)
     parser.add_argument('output_csv', type=Path)
     args = parser.parse_args()
