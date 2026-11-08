@@ -1,0 +1,4 @@
+missing_rate,average_actual_missing_rate,examples,top1_accuracy,top3_accuracy,parent_top1_accuracy,parent_top3_accuracy,three_valid_ids_rate,request_errors
+0.0,0.0,5,0.0,0.0,0.0,0.0,1.0,0
+0.3,0.3633,5,0.0,0.0,0.0,0.0,1.0,0
+0.6,0.5867,5,0.0,0.0,0.0,0.0,1.0,0
