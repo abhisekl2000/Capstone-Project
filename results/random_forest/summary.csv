@@ -1,0 +1,7 @@
+method,missing_rate,examples,top1,top3,parent_top3,unseen_targets,fallback_requests
+markov,0,50,0.16,0.22,0.3,10,
+markov,0.3,50,0.16,0.24,0.3,10,
+markov,0.6,50,0.1,0.22,0.24,10,
+random_forest,0,50,0.1,0.2,0.28,10,46
+random_forest,0.3,50,0.08,0.22,0.26,10,42
+random_forest,0.6,50,0.1,0.2,0.22,10,30

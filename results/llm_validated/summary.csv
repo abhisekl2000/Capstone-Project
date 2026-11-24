@@ -1,4 +1,0 @@
-missing_rate,examples,average_actual_missing_rate,exact_top1,exact_top3,parent_top1,parent_top3,three_valid_ids_rate,invalid_id_request_rate,candidate_target_coverage,request_errors
-0.0,10,0.0,0.0,0.0,0.0,0.2,1.0,0.0,1.0,0
-0.3,10,0.28,0.0,0.0,0.0,0.3,1.0,0.0,1.0,0
-0.6,10,0.52,0.0,0.0,0.1,0.2,1.0,0.0,1.0,0

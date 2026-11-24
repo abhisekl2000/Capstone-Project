@@ -1,0 +1,10 @@
+method,missing_rate,examples,top1,top3,parent_top3,unseen_targets,unseen_top3,known_top3,llm_requests,llm_successes,llm_failures
+markov,0.0,50,0.16,0.22,0.3,10,0.0,0.275,,,
+markov,0.3,50,0.16,0.24,0.3,10,0.0,0.3,,,
+markov,0.6,50,0.1,0.22,0.24,10,0.0,0.275,,,
+random_forest,0.0,50,0.1,0.2,0.28,10,0.0,0.25,,,
+random_forest,0.3,50,0.08,0.22,0.26,10,0.0,0.275,,,
+random_forest,0.6,50,0.1,0.2,0.22,10,0.0,0.25,,,
+hybrid,0.0,50,0.04,0.08,0.14,10,0.0,0.1,30,30,0
+hybrid,0.3,50,0.04,0.08,0.12,10,0.0,0.1,23,22,1
+hybrid,0.6,50,0.08,0.16,0.18,10,0.0,0.2,15,13,2
