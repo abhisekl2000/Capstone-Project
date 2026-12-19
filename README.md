@@ -1,5 +1,5 @@
 # Capstone-Project
-AI-Based Next Attack Prediction Under Incomplete Cybersecurity Evidence
+Predicting Cyber Attack Progression Under Incomplete Secuirty Evidence
 
 # Data Preprocessing
 From Capstone-Project, run the following command:
